@@ -1,20 +1,20 @@
-Users
+# Users
 
-Sign Up
+## Sign Up
 
 - As an unregistered and unauthorized user, I want to be able to create an account for the website through a sign-up form 
 
 Acceptance Criteria:
 - When the new user is on the /signup page:
-    - A Sign-Up button is displayed on the navigation bar (only when not logged in)
-- Upon clicking the “Sign Up” button, the user is redirected to a form for the user to enter their credentials and with appropriate validations
-The form details should have the following input fields:
-Full Name
-Username
-Email
-Password
-Confirmed Password
-Invalid data is as follows :
+   - A Sign-Up button is displayed on the navigation bar (only when not logged in)
+   - Upon clicking the “Sign Up” button, the user is redirected to a form for the user to enter their credentials and with appropriate validations
+   - The form details should have the following input fields:
+      - Full Name
+      - Username
+      - Email
+      - Password
+      - Confirmed Password
+   - Invalid data is as follows :
 Email that is already registered
 Empty boxes
 Password and confirmed password do not match
