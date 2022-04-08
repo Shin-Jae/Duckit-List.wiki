@@ -1,6 +1,6 @@
-# Users
+## Users
 
-## Sign Up
+### Sign Up
 
 - As an unregistered and unauthorized user, I want to be able to create an account for the website through a sign-up form 
 
@@ -23,7 +23,7 @@ Acceptance Criteria:
 - When invalid data is entered on the sign-up form:
    - An error message is displayed for the user that indicates which fields are invalid
 
-## Log In 
+### Log In 
 
 - As a registered and authorized user, I can log into my account, so I can access the features of Duckit List.
 
@@ -42,14 +42,14 @@ Acceptance Criteria:
 - When I enter invalid data on the log-in form
    - A message will be displayed, informing me of the validations that failed to pass
  
-## Log Out
+### Log Out
 
 - As a logged-in user, I want to be able to easily sign out so that others cannot access my account or make changes from my user profile.
 
 Acceptance Criteria:
 - When logged in, there is a button always visible from every page that I can click and that will log me out. Upon clicking the button, I am redirected to the splash page
 
-## Demo User
+### Demo User
 
 - As an unregistered and unauthorized user, I would like to visit the website as a demo user, so I have access to the same features of a registered user without signing up or logging in
 
