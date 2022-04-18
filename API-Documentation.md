@@ -4,8 +4,9 @@ This web app uses the following API routes to dynamically update the page while 
 
 ## Search Bar
 * A logged in user can search categories 
-<!--
+
     * POST /search/
+<!--
 ## Comments on a Task
 
 * A logged in user can create their own comments, adding it to the list of created comments without causing a refresh/redirect
