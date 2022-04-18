@@ -4,7 +4,7 @@ A navbar is displayed across the upper portion in each page with links to:
 - ```GET /users/signup```
 - ```GET /users/login```
 - ```GET /users/logout```
-- ```GET /tasks/new```
+- ```GET /lists```
 - ```GET /search/:query```
 
 ## Log-In Page
@@ -27,10 +27,10 @@ Routes from page:
 - ```POST /users/signup```
 
 ## Home Page
-This page displays a sign-up form 
+This page displays the home page
 
 Route to page:
-- ```GET / ```
+- ```GET /home ```
 
 Routes from page:
 - ```GET /tasks/:id```
@@ -54,7 +54,7 @@ Routes from page:
 - ```DELETE /tasks/:id```
 
 ## Create Task Page
-This page displays a form(or potentially a modal) to create a task
+This page displays a form to create a task
 
 Route to page: 
 - ```GET /tasks/new```
