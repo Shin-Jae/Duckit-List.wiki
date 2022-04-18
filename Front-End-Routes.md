@@ -5,7 +5,7 @@ A navbar is displayed across the upper portion in each page with links to:
 - ```GET /users/login```
 - ```GET /users/logout```
 - ```GET /tasks/new```
-- ```GET /search/:wordsearch```
+- ```GET /search/:query```
 
 ## Log-In Page
 This page displays a log-in form 
