@@ -12,11 +12,10 @@ This page displays a log-in form
 
 Route to page:
 - ```GET /users/login```
-- ```GET /users/demo```
 
 Routes from page:
 - ```POST /users/login```
-- ```POST /users/demo```
+- ```POST /users/login/demo```
 
 ## Sign-Up Page
 This page displays a sign-up form 
