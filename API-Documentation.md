@@ -5,11 +5,11 @@ This web app uses the following API routes to dynamically update the page while 
 ## Lists
 * A logged in user can edit a list, updating them to the list without causing a refresh/redirect
 
-    * PUT /lists
+    * PUT /lists/edit/:id
 
 * A logged in user can delete a list, removing them the list without causing a refresh/redirect
 
-    * DELETE /lists
+    * DELETE /lists/:id
 
 ## Tasks
 
