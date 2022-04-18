@@ -66,19 +66,19 @@ Routes from page:
 This page displays the edit form for the user’s task 
 
 Route to page: 
-- ```GET /tasks/:id/edit```
+- ```GET /lists```
 
 Routes from page:
-- ```POST /tasks/:id/edit```
+- ```POST /lists```
 
 ## Edit List Page
 This page displays the edit form for the user’s list 
 
 Route to page: 
-- ```GET /lists/:id/edit```
+- ```GET /lists```
 
 Routes from page:
-- ```POST /lists/:id/edit```
+- ```POST /lists```
 
 ## Search Results Page
 This page displays the searched results from search queries made by the user
