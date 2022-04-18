@@ -69,7 +69,7 @@ Route to page:
 - ```GET /tasks/:id/edit```
 
 Routes from page:
-- ```POST /lists/:id/edit```
+- ```POST /tasks/:id/edit```
 
 ## Edit List Page
 This page displays the edit form for the user’s list 
