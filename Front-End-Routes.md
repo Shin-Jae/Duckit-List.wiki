@@ -84,5 +84,5 @@ Routes from page:
 This page displays the searched results from search queries made by the user
 
 Route to page:
-- ```GET /search/:query``
+- ```GET /search/:query```
 
