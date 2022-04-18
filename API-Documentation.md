@@ -4,7 +4,7 @@ This web app uses the following API routes to dynamically update the page while 
 
 ## Search Bar
 * A logged in user can search categories 
-
+<!--
     * POST /search/
 ## Comments on a Task
 
@@ -50,3 +50,4 @@ This web app uses the following API routes to dynamically update the page while 
 
 
     * POST /api/follows/tailed
+-->
