@@ -2,10 +2,29 @@ API Routes
 
 This web app uses the following API routes to dynamically update the page while the user navigates the site.
 
+## Lists
+* A logged in user can edit a list, updating them to the list without causing a refresh/redirect
+
+    * PUT /lists
+
+* A logged in user can delete a list, removing them the list without causing a refresh/redirect
+
+    * DELETE /lists
+
+## Tasks
+
+* A logged in user can edit a task, adding them to the list without causing a refresh/redirect
+
+    * PUT /lists
+
+* A logged in user can delete a task, removing them the task without causing a refresh/redirect
+
+    * DELETE /lists
+
 ## Search Bar
 * A logged in user can search categories 
 
-    * POST /search/
+    * POST /search/:query
 <!--
 ## Comments on a Task
 
